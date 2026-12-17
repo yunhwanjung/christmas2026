@@ -13,41 +13,46 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
 <meta property="og:url" content="https://yunhwanjung.github.io/christmas2026/">
-<meta name="theme-color" content="#1e2b4e">
+<meta name="theme-color" content="#05070f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Cormorant+Garamond:wght@600&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   :root{
-    --night:#1e2b4e; --night-2:#2b3d69; --gold:#d6a53a; --gold-soft:#f4d27a;
-    --paper:#fbfaf7; --ink:#2f3445; --soft:#7d8293; --line:#e4e1da; --card:#ffffff; --gold-bg:#fbf3df;
+    --sky-1:#05070f; --sky-2:#0b1430; --sky-3:#131f45; --gold:#e2b75a; --gold-soft:#f4d27a;
+    --ink:#e9ecf4; --soft:#9aa3bd; --line:rgba(255,255,255,.14); --card:rgba(255,255,255,.05);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{-webkit-text-size-adjust:100%}
-  body{background:#e8e6e1;color:var(--ink);font-family:"Nanum Myeongjo",serif;font-weight:800;line-height:1.9;font-size:16px;word-break:keep-all}
-  .wrap{max-width:440px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden}
-  section{padding:60px 32px;text-align:center}
+  body{background:#03050b;color:var(--ink);font-family:"Nanum Myeongjo",serif;font-weight:800;line-height:1.9;font-size:16px;word-break:keep-all}
+  .wrap{max-width:440px;margin:0 auto;position:relative;overflow:hidden;
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='12' cy='30' r='.8' opacity='.7'/%3E%3Ccircle cx='70' cy='12' r='.6' opacity='.5'/%3E%3Ccircle cx='140' cy='48' r='1' opacity='.8'/%3E%3Ccircle cx='200' cy='20' r='.6' opacity='.45'/%3E%3Ccircle cx='38' cy='110' r='.7' opacity='.55'/%3E%3Ccircle cx='110' cy='95' r='.5' opacity='.4'/%3E%3Ccircle cx='180' cy='130' r='.8' opacity='.65'/%3E%3Ccircle cx='60' cy='170' r='.6' opacity='.5'/%3E%3Ccircle cx='150' cy='190' r='.9' opacity='.7'/%3E%3Ccircle cx='205' cy='205' r='.5' opacity='.4'/%3E%3Ccircle cx='95' cy='150' r='.4' opacity='.35'/%3E%3C/g%3E%3C/svg%3E"),
+      linear-gradient(to bottom,var(--sky-1) 0,var(--sky-1) 640px,var(--sky-2) 1150px,var(--sky-3) 55%,var(--sky-2) 85%,var(--sky-1) 100%)}
+  section{padding:60px 32px;text-align:center;position:relative}
   h2{font-weight:800;color:var(--gold);font-size:15px;letter-spacing:.3em;margin-bottom:26px}
-  .sans{font-family:"Noto Sans KR",sans-serif}
 
   /* 인트로 */
-  #intro{position:fixed;inset:0;background:var(--night);z-index:50;display:flex;align-items:center;justify-content:center;transition:opacity 1s ease .2s}
+  #intro{position:fixed;inset:0;background:var(--sky-1);z-index:50;display:flex;align-items:center;justify-content:center;transition:opacity 1s ease .2s}
   #intro p{color:#fff;opacity:0;animation:fadein 1.4s ease .2s forwards;text-align:center;font-size:17px;line-height:1.9}
   #intro p b{color:var(--gold-soft);font-weight:800}
   #intro.hide{opacity:0;pointer-events:none}
   @keyframes fadein{to{opacity:1}}
 
-  /* 표지 */
+  /* 표지 (5번 시안: 거룩한 밤) */
   .cover{padding:0;position:relative;text-align:left}
   .cover img{width:100%;display:block}
-  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10%;background:linear-gradient(to bottom,rgba(251,250,247,0),var(--paper));pointer-events:none}
-  .cover .when{z-index:1}
-  .cover .txt{position:absolute;left:30px;right:30px;top:9%}
-  .cover .kicker{font-family:"Noto Sans KR",sans-serif;color:var(--gold-soft);font-size:13px;letter-spacing:.32em}
-  .cover h1{font-family:"Noto Sans KR",sans-serif;font-weight:800;color:#fff;font-size:52px;line-height:1.2;margin:6px 0 18px;letter-spacing:-.01em}
-  .cover .lead{color:#e9ecf5;font-size:16.5px;line-height:1.85}
-  .cover .when{position:absolute;left:0;right:0;bottom:3%;text-align:center;color:var(--night);font-size:15.5px;line-height:1.7}
-  .cover .when b{font-size:17px}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8%;background:linear-gradient(to bottom,rgba(5,7,15,0),var(--sky-1));pointer-events:none}
+  .cover .txt{position:absolute;left:28px;right:24px;top:7%;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+  .cover .script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold);font-size:30px;line-height:1.2}
+  .cover h1{font-family:"Cormorant Garamond",serif;font-weight:600;color:#fff;font-size:50px;line-height:1.02;margin:6px 0 18px;letter-spacing:.01em}
+  .cover .lead{color:#e3e7f1;font-size:16px;line-height:1.85}
+  .cover .lead b{color:#fff}
+  .cover .when{position:absolute;left:28px;top:62%;text-shadow:0 1px 10px rgba(0,0,0,.6);padding-left:14px;border-left:1.5px solid rgba(255,255,255,.6);z-index:1}
+  .cover .when .lab{color:var(--gold);font-size:16px;line-height:1.5}
+  .cover .when .big{font-family:"Cormorant Garamond",serif;font-weight:600;color:#fff;font-size:52px;line-height:1.05}
+  .cover .when .big small{font-size:26px;margin-left:6px}
+  .cover .when .sub{color:#d5dae6;font-size:13px;line-height:1.6;margin-top:6px}
   .scroll-hint{padding:18px 0 6px;color:var(--gold);font-size:14px;letter-spacing:.06em;display:flex;flex-direction:column;align-items:center;gap:2px;
     opacity:0;animation:fadein 1s ease 2.6s forwards}
   .scroll-hint svg{width:24px;height:24px;animation:nudge 1.6s ease-in-out infinite}
@@ -55,13 +60,13 @@
   .reveal{opacity:0;transform:translateY(16px);transition:opacity 1.1s ease,transform 1.1s ease}
   .reveal.on{opacity:1;transform:none}
 
-  .star{display:block;margin:0 auto 12px;width:26px;height:26px;color:var(--gold)}
+  .star{display:block;margin:0 auto 12px;width:26px;height:26px;color:var(--gold-soft);filter:drop-shadow(0 0 6px rgba(244,210,122,.7))}
   .divider{width:1px;height:42px;background:var(--line);margin:28px auto}
 
   /* 초대의 글 */
   .invite p.msg{font-size:17px;line-height:2.1}
-  .verse{margin-top:30px;background:var(--gold-bg);border-radius:12px;padding:20px 18px;font-size:15.5px;line-height:1.95;color:#4a4232}
-  .verse cite{display:block;font-style:normal;color:var(--soft);font-size:13px;margin-top:6px}
+  .verse{margin-top:30px;background:rgba(244,210,122,.08);border:1px solid rgba(244,210,122,.28);border-radius:12px;padding:20px 18px;font-size:15.5px;line-height:1.95;color:#f1e7cc}
+  .verse cite{display:block;font-style:normal;color:var(--gold);font-size:13px;margin-top:6px}
   .from{font-size:15.5px}
   .from small{color:var(--soft);font-size:13px;margin-right:6px}
 
@@ -69,20 +74,19 @@
   .date-title{font-size:18px;margin-bottom:4px}
   .date-sub{font-size:14px;color:var(--soft);margin-bottom:24px}
   .cal{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 4px 12px}
-  .cal .mon{font-family:"Noto Sans KR",sans-serif;font-size:15px;color:var(--night);margin-bottom:8px;letter-spacing:.1em}
+  .cal .mon{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:18px;color:var(--gold-soft);margin-bottom:8px;letter-spacing:.2em}
   .cal table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
   .cal th{font-weight:800;color:var(--soft);font-size:12px;padding-bottom:10px}
-  .cal td{height:38px}
-  .cal .sun{color:#c0504d}
-  .cal .day{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:var(--night);color:var(--gold-soft);position:relative}
-  .cal .day::after{content:"★";position:absolute;top:-9px;right:-6px;font-size:12px;color:var(--gold)}
+  .cal td{height:38px;color:#d9deea}
+  .cal .sun{color:#ef9a95}
+  .cal .day{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:var(--gold-soft);color:#10183a;position:relative;box-shadow:0 0 14px rgba(244,210,122,.55)}
   .count{display:flex;justify-content:center;gap:12px;margin:30px 0 14px}
   .count div{min-width:46px}
-  .count b{display:block;font-size:24px;font-weight:800;line-height:1.3;color:var(--night)}
+  .count b{display:block;font-size:24px;font-weight:800;line-height:1.3;color:#fff}
   .count span{font-size:11px;color:var(--soft);letter-spacing:.05em}
-  .count i{font-style:normal;align-self:flex-start;padding-top:4px;color:#c9c5bd}
+  .count i{font-style:normal;align-self:flex-start;padding-top:4px;color:#5d6788}
   .dday{font-size:16px}
-  .dday em{font-style:normal;color:var(--gold)}
+  .dday em{font-style:normal;color:var(--gold-soft)}
 
   /* 오시는 길 */
   .location{padding-bottom:30px}
@@ -90,19 +94,19 @@
   .addr span{font-size:15px;color:var(--soft)}
   .map{display:block;margin:24px -32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .map img{width:100%;display:block}
-  .map-cap{font-size:13px;color:var(--soft);margin-top:10px}
+  .map-cap{font-size:13px;color:var(--soft);margin-top:12px}
   .maplinks{display:flex;margin:0 -32px;border-bottom:1px solid var(--line);background:var(--card)}
   .maplinks a{flex:1;padding:13px 0;font-size:14px;color:var(--ink);text-decoration:none;display:flex;align-items:center;justify-content:center;gap:7px}
   .maplinks a+a{border-left:1px solid var(--line)}
   .maplinks img{width:20px;height:20px;border-radius:5px;display:inline-block}
 
-  footer{background:var(--night);color:#dfe3ee;padding:54px 30px 64px;text-align:center;font-size:15.5px;line-height:1.95}
+  footer{color:#dfe3ee;padding:40px 30px 70px;text-align:center;font-size:15.5px;line-height:1.95}
   footer b{color:var(--gold-soft);font-weight:800}
   .btn{display:inline-block;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-family:inherit;font-weight:800;
     font-size:14px;padding:9px 24px;border-radius:999px;cursor:pointer;text-decoration:none;margin-top:24px}
-  footer .church{margin-top:26px;font-family:"Noto Sans KR",sans-serif;font-size:13px;letter-spacing:.2em;color:#9aa3bd}
+  footer .church{margin-top:26px;font-size:13px;letter-spacing:.3em;color:var(--soft)}
 
-  .toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);background:rgba(30,43,78,.92);color:#fff;font-size:14px;
+  .toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);background:rgba(244,210,122,.95);color:#10183a;font-size:14px;
     padding:10px 18px;border-radius:999px;z-index:80;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap}
   .toast.on{opacity:1}
 </style>
@@ -115,13 +119,17 @@
 
   <!-- 표지 -->
   <section class="cover">
-    <img src="img/cover.jpg" alt="별빛이 눈 덮인 마을과 예배당을 비추는 성탄의 밤">
+    <img src="img/cover.jpg" alt="별이 빛나는 밤, 낙타를 타고 길을 가는 동방박사들">
     <div class="txt">
-      <p class="kicker reveal">CHRISTMAS 2026</p>
-      <h1 class="reveal">성탄 잔치</h1>
-      <p class="lead reveal">예수님의 탄생을 축하하는<br>성탄 잔치에 당신을 초대합니다</p>
+      <p class="script reveal">Silent Night, Holy Night</p>
+      <h1 class="reveal">HOLY<br>CHRISTMAS</h1>
+      <p class="lead reveal">거룩한 밤 고요한 밤,<br><b>아기 예수님의 탄생</b>으로 빛나는 세상</p>
     </div>
-    <p class="when reveal"><b>2026년 12월 25일 금요일 오전 11시</b><br>수서동행교회</p>
+    <div class="when reveal">
+      <p class="lab">성탄 잔치</p>
+      <p class="big">12/25<small>11am</small></p>
+      <p class="sub">2026년 12월 25일(금) 오전 11시 · 수서동행교회</p>
+    </div>
   </section>
   <div class="scroll-hint" aria-hidden="true">아래로 내려주세요
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7l6 6 6-6"/><path d="M6 13l6 6 6-6"/></svg>
@@ -184,6 +192,7 @@
   </section>
 
   <footer>
+    <div class="divider" style="margin-top:0"></div>
     기쁜 성탄의 아침,<br>
     <b>당신과 함께</b> 예배하기를 기다립니다.
     <br><button class="btn" id="copyLink">초대장 주소 복사하기</button>
